@@ -8,6 +8,8 @@ LaTeX Beamer source for a 2013 "Type Theory Tutorial" slide deck (logic seminar 
 
 Related repos: `jgaltidor/typetheory_paper` (the companion paper, which is authoritative where it differs from these slides, since it has later corrections), `jgaltidor/twelf_tutorial` (Twelf encoding of MiniLang), and `jgaltidor/twelf_slides`.
 
+The README's "The tutorial and its repositories" table appears, word for word except for the "(this repository)" marker, in the READMEs of all three of typetheory_paper, typetheory_slides, and twelf_slides; the twelf_tutorial README has a matching map at its top. If the repos, PDF URLs, or the paper's section numbers (Twelf is section 7) change, update all four.
+
 ## Build
 
 Requires `pdflatex` with Beamer (TeX Live / MacTeX).

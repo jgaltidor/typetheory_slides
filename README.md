@@ -4,12 +4,16 @@ LaTeX (Beamer) source for a slide presentation by John Altidor, first given as a
 
 **Read the PDF:** [typetheory_slides.pdf](https://jgaltidor.github.io/typetheory_slides/typetheory_slides.pdf) (latest release; [download](https://github.com/jgaltidor/typetheory_slides/releases/latest/download/typetheory_slides.pdf) it instead, or find earlier versions on the [Releases](https://github.com/jgaltidor/typetheory_slides/releases) page).
 
-The slides accompany two other repositories:
+## The tutorial and its repositories
 
-- [jgaltidor/typetheory_paper](https://github.com/jgaltidor/typetheory_paper): the tutorial paper that covers the same material in more detail
-- [jgaltidor/twelf_tutorial](https://github.com/jgaltidor/twelf_tutorial): the Twelf encoding of MiniLang
+The tutorial is split across four repositories. The *type theory tutorial* defines MiniLang and proves its type safety on paper; the *Twelf tutorial* encodes MiniLang and those proofs in Twelf, using the source code in twelf_tutorial.
 
-[jgaltidor/twelf_slides](https://github.com/jgaltidor/twelf_slides) holds the companion slides on Twelf.
+| Repository | Contents | Covers |
+|---|---|---|
+| [typetheory_paper](https://github.com/jgaltidor/typetheory_paper) | The paper: [PDF](https://jgaltidor.github.io/typetheory_paper/typetheory_paper.pdf) | Sections 1–6: type theory tutorial; section 7: Twelf tutorial |
+| [typetheory_slides](https://github.com/jgaltidor/typetheory_slides) (this repository) | Type theory slides: [PDF](https://jgaltidor.github.io/typetheory_slides/typetheory_slides.pdf) | Slides for sections 1–6 of the paper |
+| [twelf_slides](https://github.com/jgaltidor/twelf_slides) | Twelf slides: [PDF](https://jgaltidor.github.io/twelf_slides/twelf_slides.pdf) | Slides for the Twelf tutorial, in more detail than section 7 |
+| [twelf_tutorial](https://github.com/jgaltidor/twelf_tutorial) | Twelf source code | The Twelf encoding of MiniLang and its machine-checked type-safety proofs; start here to run the proofs |
 
 **Status:** these slides date from 2013 and were corrected in October 2026 to match the paper. Where they differ, the paper is authoritative.
 
